@@ -1,0 +1,17 @@
+[general]
+name=Cartografía de Incendios Sentinel-2
+qgisMinimumVersion=3.28
+qgisMaximumVersion=3.99
+description=Detecta y permite revisar perímetros quemados con Sentinel-2 y genera cartas PNG 4:5.
+version=1.0.6
+author=GIS Dev Academy
+email=soporte@gisdev.ar
+about=Flujo en dos etapas para descargar Sentinel-2 L2A desde Earth Search, estimar un perímetro mediante cambio espectral, revisarlo en QGIS y exportar cartografía de incendios. Plugin gratuito de GIS Dev Academy (gisdev.ar).
+category=Raster
+icon=icon.svg
+experimental=False
+deprecated=False
+tags=incendios,sentinel-2,dNBR,área quemada,cartografía,fuego,teledetección
+homepage=https://gisdev.ar/soluciones/focos-de-calor
+tracker=https://github.com/edquiroga80/qgis-incendios-carto/issues
+repository=https://github.com/edquiroga80/qgis-incendios-carto

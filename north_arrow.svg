@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="180" viewBox="0 0 120 180">
+  <path d="M60 8 L98 120 L60 98 L22 120 Z" fill="#ffffff" stroke="#111111" stroke-width="5"/>
+  <path d="M60 8 L60 98 L22 120 Z" fill="#111111"/>
+  <text x="60" y="168" font-family="sans-serif" font-size="35" font-weight="bold" text-anchor="middle">N</text>
+</svg>
+

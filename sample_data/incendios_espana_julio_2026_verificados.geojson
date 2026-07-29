@@ -1,0 +1,457 @@
+{
+  "type": "FeatureCollection",
+  "name": "incendios_espana_julio_2026_verificados",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "metadata": {
+    "fecha_compilacion": "2026-07-27",
+    "alcance": "Incendios de relevancia operativa: SOP2 notificados por Protección Civil hasta el 12 de julio, más tres grandes incendios confirmados posteriormente.",
+    "advertencia": "Las coordenadas representan localidades o cabeceras municipales y no focos de ignición ni perímetros oficiales."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.28458,
+          42.35349
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-01",
+        "incendio_localidad": "Morillo–La Fueva (referencia: Morillo de Monclús)",
+        "provincia": "Huesca",
+        "comunidad_autonoma": "Aragón",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260705.pdf/e36f8852-2491-35a4-f42f-60257b1918c8",
+        "fuente_coordenada": "https://mapcarta.com/es/18577870",
+        "id": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73804,
+          40.06795
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-02",
+        "incendio_localidad": "Borox",
+        "provincia": "Toledo",
+        "comunidad_autonoma": "Castilla-La Mancha",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260705.pdf/e36f8852-2491-35a4-f42f-60257b1918c8",
+        "fuente_coordenada": "https://mapcarta.com/es/18601248",
+        "id": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0401845,
+          41.9602172
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-03",
+        "incendio_localidad": "La Bisbal d’Empordà",
+        "provincia": "Girona",
+        "comunidad_autonoma": "Cataluña",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260705.pdf/e36f8852-2491-35a4-f42f-60257b1918c8",
+        "fuente_coordenada": "https://geloky.com/geocoding/place/la%2BBisbal%2Bd%27Empord%C3%A0%2BSpain",
+        "id": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3234,
+          42.16121
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-04",
+        "incendio_localidad": "Loporzano",
+        "provincia": "Huesca",
+        "comunidad_autonoma": "Aragón",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260705.pdf/e36f8852-2491-35a4-f42f-60257b1918c8",
+        "fuente_coordenada": "https://mapcarta.com/es/18581878",
+        "id": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.43001,
+          39.81564
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-05",
+        "incendio_localidad": "Soneja",
+        "provincia": "Castellón",
+        "comunidad_autonoma": "Comunitat Valenciana",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260705.pdf/e36f8852-2491-35a4-f42f-60257b1918c8",
+        "fuente_coordenada": "https://mapcarta.com/es/17367296",
+        "id": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.04711,
+          41.89629
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-06",
+        "incendio_localidad": "Artesa de Segre",
+        "provincia": "Lleida",
+        "comunidad_autonoma": "Cataluña",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/18604322",
+        "id": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.62112,
+          41.5314
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-06",
+        "incendio_localidad": "Carme",
+        "provincia": "Barcelona",
+        "comunidad_autonoma": "Cataluña",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://www.ayuntamiento-espana.es/ayuntamiento-carme.html",
+        "id": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13532,
+          41.60862
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-06",
+        "incendio_localidad": "Sentmenat",
+        "provincia": "Barcelona",
+        "comunidad_autonoma": "Cataluña",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/18564008",
+        "id": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2601,
+          41.792
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-07",
+        "incendio_localidad": "Torreflor (Torrefeta i Florejacs)",
+        "provincia": "Lleida",
+        "comunidad_autonoma": "Cataluña",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia municipal; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/25063646",
+        "id": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.512,
+          41.8858
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-08",
+        "incendio_localidad": "Castillonroy",
+        "provincia": "Huesca",
+        "comunidad_autonoma": "Aragón",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/25062338",
+        "id": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.90357,
+          41.75171
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-08",
+        "incendio_localidad": "Navarcles",
+        "provincia": "Barcelona",
+        "comunidad_autonoma": "Cataluña",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/18576910",
+        "id": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.9846,
+          41.3014
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-08",
+        "incendio_localidad": "Gavà",
+        "provincia": "Barcelona",
+        "comunidad_autonoma": "Cataluña",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia municipal; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/25057916",
+        "id": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.35854,
+          41.32934
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-08",
+        "incendio_localidad": "Aiguamúrcia",
+        "provincia": "Tarragona",
+        "comunidad_autonoma": "Cataluña",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/18607244",
+        "id": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2303,
+          41.6009
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-09",
+        "incendio_localidad": "Montornès de Segarra",
+        "provincia": "Lleida",
+        "comunidad_autonoma": "Cataluña",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia municipal; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/25063448",
+        "id": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.93941,
+          37.16759
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-09",
+        "incendio_localidad": "Los Gallardos",
+        "provincia": "Almería",
+        "comunidad_autonoma": "Andalucía",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/17375112",
+        "id": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.28757,
+          42.46625
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-11",
+        "incendio_localidad": "Ribas de Sil",
+        "provincia": "Lugo",
+        "comunidad_autonoma": "Galicia",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Referencia de San Clodio/Concello; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/N12147778839",
+        "id": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.04086,
+          40.75609
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-12",
+        "incendio_localidad": "Peñarroya de Tastavins",
+        "provincia": "Teruel",
+        "comunidad_autonoma": "Aragón",
+        "categoria": "Situación Operativa 2 (SOP2)",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.proteccioncivil.es/documents/20121/0/Informe%20de%20Seguimiento%20de%20IIFF%2020260712.pdf/8b55b3df-3ce3-8abf-6be1-42aafc4849c8",
+        "fuente_coordenada": "https://mapcarta.com/es/18573488",
+        "id": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.99972,
+          42.27913
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-15",
+        "incendio_localidad": "Orés",
+        "provincia": "Zaragoza",
+        "comunidad_autonoma": "Aragón",
+        "categoria": "Gran incendio posterior al último avance nacional",
+        "precision_coordenada": "Punto de referencia de la localidad; no es el foco exacto",
+        "fuente_fecha": "https://www.infobae.com/espana/agencias/2026/07/15/preocupacion-por-el-incendio-de-ores-por-su-potencial-de-crecimiento-y-destruccion/",
+        "fuente_coordenada": "https://mapcarta.com/es/18575600",
+        "id": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8841,
+          40.4313
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-22",
+        "incendio_localidad": "Burgohondo",
+        "provincia": "Ávila",
+        "comunidad_autonoma": "Castilla y León",
+        "categoria": "Gran incendio posterior al último avance nacional",
+        "precision_coordenada": "Punto de referencia municipal; no es el foco exacto",
+        "fuente_fecha": "https://www.infobae.com/espana/agencias/2026/07/22/una-veintena-de-medios-combate-un-incendio-con-riesgo-en-burgohondo-avila/",
+        "fuente_coordenada": "https://mapcarta.com/es/25056978",
+        "id": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.232562,
+          39.8233
+        ]
+      },
+      "properties": {
+        "fecha_inicio": "2026-07-25",
+        "incendio_localidad": "La Vall d’Uixó",
+        "provincia": "Castellón",
+        "comunidad_autonoma": "Comunitat Valenciana",
+        "categoria": "Gran incendio posterior al último avance nacional",
+        "precision_coordenada": "Punto de referencia municipal; no es el foco exacto",
+        "fuente_fecha": "https://elpais.com/espana/2026-07-27/ultima-hora-de-los-incendios-forestales-en-directo-el-incendio-de-madrid-sigue-activo-mientras-las-labores-de-extincion-se-concentran-en-el-embalse-de-san-juan.html",
+        "fuente_coordenada": "https://en.db-city.com/Spain--Valencia--Castellon--La-Vall-d%27Uix%C3%B3",
+        "id": 20
+      }
+    }
+  ]
+}
